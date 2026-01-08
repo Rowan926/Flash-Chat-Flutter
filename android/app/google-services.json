@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "261950013386",
+    "project_id": "flash-chat-18368",
+    "storage_bucket": "flash-chat-18368.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:261950013386:android:bd7499519358c93de81933",
+        "android_client_info": {
+          "package_name": "com.Rowan926.flash_chat_flutter"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyA3cN0BD5cyNdwqMBaqc44UNm5EOcdHzdU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
